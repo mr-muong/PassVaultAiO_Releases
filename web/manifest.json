@@ -1,0 +1,12 @@
+{
+  "name": "PassVaultAiO",
+  "short_name": "PassVaultAiO",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1766E8",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icons/icon-256.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}
